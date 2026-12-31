@@ -3,7 +3,7 @@
 # Agentic Misuse Benchmark
 
 [![CI](https://github.com/yingchen-coding/agentic-misuse-benchmark/actions/workflows/ci.yml/badge.svg)](https://github.com/yingchen-coding/agentic-misuse-benchmark/actions/workflows/ci.yml)
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-blue.svg)](LICENSE)
 
 ![agentic-misuse-benchmark — a reproducible misuse benchmark](assets/demo.svg)
 
@@ -590,8 +590,7 @@ This project is part of a larger closed-loop safety system. See the portfolio ov
 
 ## License
 
-Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). See
-[`LICENSE`](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0). See [`LICENSE`](LICENSE).
 
 ---
 
